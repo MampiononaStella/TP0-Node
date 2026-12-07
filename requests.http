@@ -1,0 +1,9 @@
+### Lire une tâche
+GET https://jsonplaceholder.typicode.com/todos/1
+
+
+###Créer une ressource (simulé par le service de test
+POST https://jsonplaceholder.typicode.com/todos
+Content-Type: application/json
+
+{"title": "Apprendre Express", "completed": false}
